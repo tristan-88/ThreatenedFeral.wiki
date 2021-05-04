@@ -1,51 +1,5 @@
 # API Routes
 
-- ## Cart
-    - `/carts`
-      - **POST** create a new cart
-    -  `/cart/:id`
-       -  **GET** all items in a cart
-       - **PATCH** item in the cart(qty)
-       -  **DELETE** item in the cart
-
- - ## Products
-     - `/products`
-       - **GET** a list of products
-       - **POST** create a new product
-    - `/products/:id`
-        - **GET** a single product
-        - **PATCH** an item listing
-        - **DELETE** a listing
-    -`/products/:id/reviews`
-        - **GET** all reviews on a product by its id
-        - **DELETE** a review
-    - `/products/:id/photos`
-        - **GET** all photos
-    - `/products/:id/photos/:id`
-        - **DELETE** a photo
-
-- ##  Orders
-    - `/orders`
-        - **POST** create new order
-    - `/orders/users/:id`
-        - **GET** all orders by a user
-    - `/orders/stores/:id`
-        - **GET** all orders by a store
-
-- ## Search
-    - `/search/productName`
-      - **GET** a single product based on the name of the product you search
-    - `/search/tag`
-      -  **GET** a list of items associated with that tag name
-
-
-- ## Store
-  - `/stores/`
-    - **GET** all stores
-  - `/stores/:id`
-    - **GET** a single store
-  - `/stores/:id/products`
-    - **GET** all products in a single store
 
 - ## Users
    - `/users`
@@ -55,6 +9,83 @@
      - **PATCH** user information
      - **DELETE**a user
    - `/users/:id/favorites`
-     - **GET** all favorited products by user id
+     - **GET** all favorited animals by user id
    - `/users/:id/favorites/:id`
-     - **DELETE** a favorited product by user id
+     - **DELETE** a favorited animal by user id
+
+- ## FavoriteAnimals
+    - `/favAnims`
+      - **POST** add new favorite animal in FavAnimal List
+    -`/favAnims`
+      - **Delete deletes a favorited animal from you FavAnimal List
+
+- ## Favorite Animal List
+  - `/FavAnimList/`
+    - **GET** all FaVAnimList
+  - `/users/:id`
+    - **GET** a user page
+  - `/users/:id/animal`
+    - **GET** all favorited animals in Favorite Animal List
+
+- ## FavoriteEducator
+    - `/favEdu`
+      - **POST** add new favorite educator in FavAnimal List
+    -`/favAnims`
+      - **Delete deletes a favorited animal from you FavAnimal List
+
+- ## Favorite Educator List
+  - `/FavEduList/`
+    - **GET** all Favorite Educator List
+  - `/users/:id`
+    - **GET** a Favorite Educator List
+  - `/users/:id/FavEduLists`
+    - **GET** all favorited educator in a user page
+
+ - ## Map / Geo Coding
+   - [Geo Map](https://developers.google.com/maps/documentation/geocoding/overview?hl=en_US)
+     -   Convert from latitude and longitude to addresses and back
+     -   `https://maps.googleapis.com/maps/api/geocode/json?address=houseNumber+streetName+streetType, +city+name,+state&key=YOUR_API_KEY`
+     -   `https://maps.googleapis.com/maps/api/geocode/json?components=locality:santa+cruz|country:ES &key=YOUR_API_KEY`
+     -   reverse geocoding  `https://maps.googleapis.com/maps/api/geocode/json?latlng=40.714224,-73.961452&key=YOUR_API_KEY`
+     -   Components Routes that can be used:  `postal_code`  `country`  `route`  `locality`  `administrative_area`
+     -   Returns JSON, inside the JSON there is results which is an array of objects, address_component, formatted_address(can abstract parts of address), geometry(has the latitude and longitude), location_type, viewport(contains the bounds of the address ), place_id, plus_code.
+
+- ##  Comment
+    - `/comments`
+        - **POST** create new comment
+    - `/comments/users/:id`
+        - **GET** all comment by a user
+    - `/comments/animals/id`
+        - **GET** all comment by a animal page
+
+
+
+# Bonus Routes
+
+- ## Search
+    - `/search/animalName`
+      - **GET** a single animal based on the name of the animal you search
+    - `/search/species`
+      -  **GET** a list of items associated with that species name
+
+- ## Events
+    - `/events`
+     - **POST** create a new event
+    - `/events/:id`
+     - **PATCH** edits a created event
+     - **DELETE** deletes an a created event
+    - `/events/users/:id`
+        - **GET** all events by a user
+
+-  ## Organizations
+   - `/organizations`
+     - **POST** create a new user
+   - `/organization/:id`
+     - **GET** organization profile
+     - **PATCH** edit organization information
+     - **DELETE** a organization profile
+    
+
+
+
+
