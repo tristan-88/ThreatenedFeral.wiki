@@ -6,7 +6,7 @@ Welcome to the ThreatenedFeral wiki!
 
 [Frontend Routes](https://github.com/tristan-88/ThreatenedFeral/wiki/Frontend-Routes)
 
-[API Routes]()
+[API Routes](https://github.com/tristan-88/ThreatenedFeral/wiki/API-Routes)
 
 [Mock Up](https://github.com/tristan-88/ThreatenedFeral/wiki/Mock-Up)
 
