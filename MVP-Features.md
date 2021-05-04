@@ -24,9 +24,9 @@
 
 ### 6. Favorite
   * Users will be able to go to Main Page/Single Animal Page to `favorite` an Animal(s).
-  * User will be able to removed their favorited animal(s) from their own personal list in User Page.
-  * User will be able to like educators as well and have them be added in their Favorite Educator List.
-  * User will ability to remove previous favorited educator from their Favorite Educator List.
+  * User will be able to `removed` their favorited animal(s) from their own personal list in User Page.
+  * User will be able to `like` educators as well and have them be `added `in their Favorite Educator List.
+  * User will ability to `remove` previous favorited educator from their Favorite Educator List.
 
 
 
