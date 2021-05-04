@@ -1,14 +1,14 @@
 Welcome to the ThreatenedFeral wiki!
 
-[MVP Feature List](https://github.com/tristan-88/disChord/wiki/MVP-Feature-List)
+[MVP Feature List](https://github.com/tristan-88/ThreatenedFeral/wiki/MVP-Features)
 
-[Database Schema](https://github.com/tristan-88/disChord/wiki/Database-Schema)
+[Database Schema]()
 
-[Frontend Routes](https://github.com/tristan-88/disChord/wiki/Frontend-Routes)
+[Frontend Routes]()
 
-[API Routes](https://github.com/tristan-88/disChord/wiki/Api-Routes)
+[API Routes]()
 
 [Mock Up]()
 
-[User Stories](https://github.com/tristan-88/disChord/wiki/User-Stories)
+[User Stories]()
 
