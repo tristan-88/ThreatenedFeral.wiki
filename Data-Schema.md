@@ -1,0 +1,1 @@
+![Database Schema](https://drawsql.app/app-academy-31/diagrams/threathend-feral-schema)
