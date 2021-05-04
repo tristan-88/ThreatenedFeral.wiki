@@ -1,3 +1,5 @@
+Note: _These pages are mere mock-up final app will have variations from what is scene below. Thank you for understanding._
+
 [Live MockUp Link](https://dachshund-denim-76k8.squarespace.com/config/pages)
 
 # Landing Page/Splash
