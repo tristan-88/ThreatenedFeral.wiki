@@ -8,7 +8,7 @@ Welcome to the ThreatenedFeral wiki!
 
 [API Routes]()
 
-[Mock Up]()
+[Mock Up](https://github.com/tristan-88/ThreatenedFeral/wiki/Mock-Up)
 
 [User Stories]()
 
