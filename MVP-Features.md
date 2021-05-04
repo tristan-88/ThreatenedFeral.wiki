@@ -28,9 +28,13 @@
   * User will be able to `like` educators as well and have them be `added `in their Favorite Educator List.
   * User will ability to `remove` previous favorited educator from their Favorite Educator List.
 
+### 7. Production README
+  * Explanation of app functionality and features
+  * Step by Step process how to set up app in development/local environment
+  * Technologies used with in the App
+  * Link to live sites
+  * Link to Wiki docs
 
-
- 
 ****
 
 ## Bonus Features
