@@ -4,7 +4,7 @@ Welcome to the ThreatenedFeral wiki!
 
 [Database Schema]()
 
-[Frontend Routes]()
+[Frontend Routes](https://github.com/tristan-88/ThreatenedFeral/wiki/Frontend-Routes)
 
 [API Routes]()
 
