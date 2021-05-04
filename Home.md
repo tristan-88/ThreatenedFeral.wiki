@@ -8,5 +8,7 @@ Welcome to the ThreatenedFeral wiki!
 
 [API Routes](https://github.com/tristan-88/disChord/wiki/Api-Routes)
 
+[Mock Up]()
+
 [User Stories](https://github.com/tristan-88/disChord/wiki/User-Stories)
 
