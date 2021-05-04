@@ -1,1 +1,1 @@
-![Database Schema](https://drawsql.app/app-academy-31/diagrams/threathend-feral-schema)
+![Database Schema](https://raw.githubusercontent.com/tristan-88/React-Redux-Project-Quora-Clone/main/frontend/src/project-items/Screen%20Shot%202021-05-04%20at%203.46.28%20PM.png)
