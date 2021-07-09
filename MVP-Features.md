@@ -8,7 +8,7 @@
   * Will prompt guests to login or create an account if they attempt to post or answer questions. 
 
 ### 3. Animal Listing
-  * Register users will have the ability to `Endangered Animal List`.
+  * Register users will have the ability to see `Endangered Animal List`.
   * When `clicking` on specific Animal they will be directed to Single Animal Page.
 
 
